@@ -1,41 +1,63 @@
-<div align="center">
+# Rakesh Bisht
 
-<h2>Rakesh Bisht</h2>
+**I love open source, and I love building with AI.**
 
-Developer tools · AI agents · MCP servers · Cursor plugins
+<a href="https://github.com/sponsors/raksbisht"><img src="assets/sponsor.svg" alt="Sponsor my open source work" height="44"></a>
 
-<a href="https://www.npmjs.com/~raksbisht">npm</a> &nbsp;·&nbsp; <a href="https://cursor.directory/u/raksbisht?tab=plugins">Cursor Directory</a> &nbsp;·&nbsp; <a href="https://github.com/raksbisht?tab=repositories">All repositories</a>
+[npm](https://www.npmjs.com/~raksbisht) · [Cursor Directory](https://cursor.directory/u/raksbisht?tab=plugins) · [Repositories](https://github.com/raksbisht?tab=repositories)
 
-</div>
+Open source is where I enjoy building most, both making my own projects and contributing to others. AI agents now help me chase that dream by turning more of my ideas into real tools that anyone can use, read and improve.
 
-<br />
+I don't tie myself to one language or stack. I start with a problem worth solving, pick whatever fits, and share the result.
 
-I build small, focused tools for developers. Most of them start as an annoyance in my own workflow and end up as a CLI, an MCP server or an editor plugin. I work mainly in JavaScript , PHP , Python, and lately in Rust.
+## Featured projects
 
-### Currently building
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/raksbisht/sitechat"><img src="https://raw.githubusercontent.com/raksbisht/sitechat/main/docs/images/widget.png" alt="SiteChat home page with the chat widget open"></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/raksbisht/oneleaf"><img src="https://raw.githubusercontent.com/raksbisht/oneleaf/main/assets/screenshots/documents-light.png" alt="OneLeaf showing a MongoDB collection as a table"></a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/raksbisht/sitechat">SiteChat</a></h3>
+      <p>A self-hosted AI support chatbot trained on your own website and docs.</p>
+      <ul>
+        <li>Add it to any site with one script tag</li>
+        <li>Choose Ollama, OpenAI, Anthropic or Azure</li>
+        <li>Run it with local models to keep conversations on your servers</li>
+      </ul>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/raksbisht/oneleaf">OneLeaf</a></h3>
+      <p>A lightweight MongoDB admin for local development that runs in your browser.</p>
+      <ul>
+        <li>Start it with <code>npx @raksbisht/oneleaf</code></li>
+        <li>Browse, edit, aggregate and explain queries</li>
+        <li>CLI and MCP server for AI agents, read-only by default</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-<p>
-  <a href="https://github.com/raksbisht/rustyweb"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=raksbisht&repo=rustyweb&theme=transparent&title_color=2f81f7&icon_color=8b949e&text_color=8b949e&border_color=30363d&border_radius=8&description_lines_count=2" alt="rustyweb" /></a>
-  <a href="https://github.com/raksbisht/litequeue"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=raksbisht&repo=litequeue&theme=transparent&title_color=2f81f7&icon_color=8b949e&text_color=8b949e&border_color=30363d&border_radius=8&description_lines_count=2" alt="litequeue" /></a>
-</p>
+## More of my projects
 
-### Recent projects
+| Project | What it does |
+| :-- | :-- |
+| **[litequeue](https://github.com/raksbisht/litequeue)** | Background jobs for Node.js without Redis: retries, backoff, timeouts, unique jobs and chains |
+| **[rustyweb](https://github.com/raksbisht/rustyweb)** | Minimal, Express-style web framework with simple routing and middleware |
+| **[storybook&#8209;mcp](https://github.com/raksbisht/storybook-mcp)** | MCP server that lets AI agents browse and search any Storybook |
+| **[secret&#8209;history](https://github.com/raksbisht/secret-history)** | Finds credentials that were deleted from the code but still live in git history |
 
-<p>
-  <a href="https://github.com/raksbisht/sitechat"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=raksbisht&repo=sitechat&theme=transparent&title_color=2f81f7&icon_color=8b949e&text_color=8b949e&border_color=30363d&border_radius=8&description_lines_count=2" alt="sitechat" /></a>
-  <a href="https://github.com/raksbisht/secret-history"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=raksbisht&repo=secret-history&theme=transparent&title_color=2f81f7&icon_color=8b949e&text_color=8b949e&border_color=30363d&border_radius=8&description_lines_count=2" alt="secret-history" /></a>
-</p>
-<p>
-  <a href="https://github.com/raksbisht/storybook-mcp"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=raksbisht&repo=storybook-mcp&theme=transparent&title_color=2f81f7&icon_color=8b949e&text_color=8b949e&border_color=30363d&border_radius=8&description_lines_count=2" alt="storybook-mcp" /></a>
-  <a href="https://github.com/raksbisht/reviewhub"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=raksbisht&repo=reviewhub&theme=transparent&title_color=2f81f7&icon_color=8b949e&text_color=8b949e&border_color=30363d&border_radius=8&description_lines_count=2" alt="reviewhub" /></a>
-</p>
+## Smaller tools and plugins
 
-### Also made
-
-**Git utilities:** [morning-git](https://github.com/raksbisht/morning-git) · [git-receipt](https://github.com/raksbisht/git-receipt) · [blame-yourself](https://github.com/raksbisht/blame-yourself)
-
-**Cursor plugins:** [image-to-html](https://github.com/raksbisht/image-to-html) · [vibe-code-cleaner](https://github.com/raksbisht/vibe-code-cleaner) · [dead-code-finder](https://github.com/raksbisht/dead-code-finder) · [no-secrets](https://github.com/raksbisht/no-secrets)
-
-### Tech
-
-<img src="https://skillicons.dev/icons?i=js,nodejs,python,rust,git&perline=10" height="36" alt="JavaScript, Node.js, Python, Rust, Git" />
+| Type | Projects |
+| :-- | :-- |
+| **Git tools** | [morning-git](https://github.com/raksbisht/morning-git) · [git-receipt](https://github.com/raksbisht/git-receipt) · [blame-yourself](https://github.com/raksbisht/blame-yourself) |
+| **Cursor plugins** | [image-to-html](https://github.com/raksbisht/image-to-html) · [vibe-code-cleaner](https://github.com/raksbisht/vibe-code-cleaner) · [dead-code-finder](https://github.com/raksbisht/dead-code-finder) · [no-secrets](https://github.com/raksbisht/no-secrets) |
+| **Self-hosted apps** | [reviewhub](https://github.com/raksbisht/reviewhub), a dashboard for tracking App Store and Google Play reviews |
+| **npm utilities** | [is-jwt-token](https://github.com/raksbisht/is-jwt-token) · [is-numeric-emoji](https://github.com/raksbisht/is-numeric-emoji) |
+| **Learning** | [software-design-patterns](https://github.com/raksbisht/software-design-patterns) · [coding-questions](https://github.com/raksbisht/coding-questions) · [scikit-learn examples](https://github.com/raksbisht/Machine-Learning-with-Scikit-Learn) |
